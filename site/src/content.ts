@@ -374,6 +374,7 @@ const parseActualite = (
 		id,
 		titre: localize(data.titre, locale) ?? "",
 		texte: localize(data.texte, locale) ?? "",
+		texteHtml: localize(data.texteHtml, locale) ?? "",
 		date,
 		annee: date.getFullYear(),
 	} as Actualite;

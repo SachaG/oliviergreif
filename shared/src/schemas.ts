@@ -4,7 +4,7 @@
 //
 // `.meta()` keys used by the admin:
 // - title: field label
-// - widget: "textarea" | "html" | "time" (default: a one-line text input)
+// - widget: "textarea" | "html" | "markdown" | "time" (default: a one-line text input)
 // - reference: name of the collection a value points to
 // - localized: the field holds one value per locale ({ fr, en })
 import { z } from "zod";
@@ -47,7 +47,7 @@ export type ConcertData = z.infer<typeof concertSchema>;
 export const actualiteSchema = z.object({
 	titre: localized(z.string()).meta({ title: "Titre" }),
 	date: isoDate.meta({ title: "Date" }),
-	texte: localized(z.string()).meta({ title: "Texte", widget: "html" }),
+	texte: localized(z.string()).meta({ title: "Texte", widget: "markdown" }),
 });
 export type ActualiteData = z.infer<typeof actualiteSchema>;
 

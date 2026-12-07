@@ -1,6 +1,6 @@
 ---
 import { getActualite, getPath } from "@/content";
-import { renderMarkdown, truncateWords } from "@/helpers";
+import { toPlainText, truncateWords } from "@/helpers";
 import Date from "@components/Date.astro";
 import FeedItemHeading from "@components/FeedItemHeading.astro";
 import { getLocale } from "@/i18n";
@@ -9,13 +9,14 @@ const locale = getLocale(Astro.currentLocale);
 
 const { id, truncate = false } = Astro.props;
 const actualite = getActualite(id, locale);
-const { titre, texte, date } = actualite;
+const { titre, texte, texteHtml, date } = actualite;
 
-const texte_ = truncate ? truncateWords(texte, 10) + "…" : texte;
+// excerpts are built from the raw text, so truncation can't break the markup
+const excerpt = truncate && truncateWords(toPlainText(texte), 10) + "…";
 ---
 
 <div>
 	<Date date={date} />
 	<FeedItemHeading path={getPath(actualite)} content={titre} />
-	<div set:html={renderMarkdown(texte_)} />
+	{excerpt ? <div>{excerpt}</div> : <div set:html={texteHtml} />}
 </div>

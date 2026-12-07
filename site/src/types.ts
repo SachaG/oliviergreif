@@ -98,7 +98,10 @@ export type Actualite = {
 	date: Date;
 	annee?: number;
 	titre: string;
+	// raw Markdown, e.g. for excerpts
 	texte: string;
+	// rendered HTML
+	texteHtml: string;
 };
 export type ActualiteWithId = Actualite & WithSlug;
 

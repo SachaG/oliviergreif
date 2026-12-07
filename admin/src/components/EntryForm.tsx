@@ -1,6 +1,6 @@
 // Edit form generated from a collection's JSON Schema (z.toJSONSchema of the
 // shared Zod schema), using the `.meta()` hints: title, widget, reference, localized.
-import { useState, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { locales, sourceLocale } from "@ogreif/shared/i18n";
 
 type JsonSchema = {
@@ -197,9 +197,49 @@ function Input({ widget, value, onChange, required }: InputProps) {
 					)}
 				</>
 			);
+		case "markdown":
+			return (
+				<>
+					<textarea rows={6} {...common} />
+					{value && <MarkdownPreview markdown={value} />}
+				</>
+			);
 		default:
 			return <input {...common} />;
 	}
+}
+
+// rendered by the server with the same Markdown pipeline as the site;
+// only fetched while the preview is open, and debounced while typing
+function MarkdownPreview({ markdown }: { markdown: string }) {
+	const [open, setOpen] = useState(false);
+	const [html, setHtml] = useState("");
+	useEffect(() => {
+		if (!open) return;
+		const controller = new AbortController();
+		const timeout = setTimeout(async () => {
+			try {
+				const response = await fetch("/api/markdown", {
+					method: "POST",
+					body: markdown,
+					signal: controller.signal,
+				});
+				if (response.ok) setHtml(await response.text());
+			} catch {
+				// aborted by a newer edit, or offline: keep the previous preview
+			}
+		}, 300);
+		return () => {
+			clearTimeout(timeout);
+			controller.abort();
+		};
+	}, [open, markdown]);
+	return (
+		<details onToggle={(e) => setOpen(e.currentTarget.open)}>
+			<summary className="muted">Aperçu</summary>
+			<div className="preview" dangerouslySetInnerHTML={{ __html: html }} />
+		</details>
+	);
 }
 
 type ReferencePickerProps = { title: ReactNode; options: Option[]; value: string[]; onChange: (value: string[]) => void };

@@ -1,5 +1,4 @@
 import slugify from "slugify";
-import { marked } from "marked";
 import type { OeuvreWithId, WithId, WithSlug } from "@/types";
 import { locales } from "@/i18n";
 
@@ -66,6 +65,16 @@ export const byNumberOfInstruments = (catalogue: OeuvreWithId[]) =>
 		}))
 		.filter(({ items }) => items.length > 0);
 
-// Render Markdown to HTML (raw HTML in the source is passed through as-is)
-export const renderMarkdown = (text: string = "") =>
-	marked.parse(text, { async: false });
+// Strip Markdown and HTML markup, e.g. to build a plain-text excerpt
+export const toPlainText = (text: string = "") =>
+	text
+		.replace(/<[^>]*>/g, "") // HTML tags
+		.replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1") // links and images
+		.replace(/^\s{0,3}(#{1,6}|>|[-*+]|\d+\.)\s+/gm, "") // headings, quotes, lists
+		.replace(/(\*\*|__|\*|_|`)(.+?)\1/g, "$2") // emphasis, code
+		.replace(/&nbsp;/g, " ")
+		.replace(/&(amp|lt|gt|quot|#39);/g, (_, e) =>
+			({ amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'" })[e as string]!,
+		)
+		.replace(/\s+/g, " ")
+		.trim();

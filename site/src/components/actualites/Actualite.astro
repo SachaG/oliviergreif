@@ -1,6 +1,5 @@
 ---
 import { getActualite, getSectionPath, SectionId } from "@/content";
-import { renderMarkdown } from "@/helpers";
 import Date from "@components/Date.astro";
 import PageLayout from "@components/layouts/PageLayout.astro";
 import { getLocale } from "@/i18n";
@@ -9,7 +8,7 @@ const locale = getLocale(Astro.currentLocale);
 
 const { id } = Astro.props;
 const actualite = getActualite(id, locale);
-const { titre, texte, date } = actualite;
+const { titre, texteHtml, date } = actualite;
 ---
 
 <PageLayout
@@ -23,6 +22,6 @@ const { titre, texte, date } = actualite;
 	<div
 		slot="page-content"
 		class="text-content"
-		set:html={renderMarkdown(texte)}
+		set:html={texteHtml}
 	/>
 </PageLayout>

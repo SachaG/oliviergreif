@@ -5,7 +5,7 @@ import {
 	getSectionPath,
 	SectionId,
 } from "@/content";
-import { truncateWords } from "@/helpers";
+import { toPlainText, truncateWords } from "@/helpers";
 import Date from "@components/Date.astro";
 import FeedItemHeading from "@components/FeedItemHeading.astro";
 import T from "@components/T.astro";
@@ -19,7 +19,7 @@ const actus = getActualites(locale);
 const actualite = actus.at(0)!;
 const { titre, texte, date } = actualite;
 
-const texte_ = truncateWords(texte, 10) + "…";
+const texte_ = truncateWords(toPlainText(texte), 10) + "…";
 ---
 
 <section>
