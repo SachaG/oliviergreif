@@ -1,4 +1,5 @@
 import slugify from "slugify";
+import { marked } from "marked";
 import type { OeuvreWithId, WithId, WithSlug } from "@/types";
 import { locales } from "@/i18n";
 
@@ -64,3 +65,7 @@ export const byNumberOfInstruments = (catalogue: OeuvreWithId[]) =>
 			items: catalogue.filter((o) => o.instruments?.length === count + 1),
 		}))
 		.filter(({ items }) => items.length > 0);
+
+// Render Markdown to HTML (raw HTML in the source is passed through as-is)
+export const renderMarkdown = (text: string = "") =>
+	marked.parse(text, { async: false });

@@ -1,0 +1,176 @@
+# Articles et pages web mentionnant Olivier Greif.
+# Chaque entrée a été ouverte et vérifiée (novembre 2026).
+# Champs : id, titre, url, publication, auteur (si connu), langue (fr/en),
+# date (AAAA-MM-JJ ou AAAA-MM ; null si inconnue ; pour Wikipédia,
+# date de création de l’article), resume.
+
+- id: "ionarts-2005"
+  titre: "Who Was Olivier Greif?"
+  url: "https://ionarts.blogspot.com/2005/05/who-was-olivier-greif.html"
+  publication: "Ionarts"
+  auteur: "Charles T. Downey"
+  langue: "en"
+  date: "2005-05-16"
+  resume: >
+      Présentation biographique et panorama des œuvres, à partir d’un article de Pierre Gervasoni dans Le Monde, avec des pistes discographiques.
+
+- id: "audaud-2006"
+  titre: "OLIVIER GREIF: Sonata de Requiem, Piano Trio – Emmanuelle Bertrand, cello; Pascal Amoyel, piano; Antje Weithaas, violin – Harmonia Mundi"
+  url: "https://www.audaud.com/?p=12358"
+  publication: "Audiophile Audition"
+  auteur: "Tom Gibbs"
+  langue: "en"
+  date: "2006-07-01"
+  resume: >
+      Critique du disque Harmonia Mundi (Sonate de Requiem et Trio), avec une courte biographie ; disque « très vivement recommandé ».
+
+- id: "lafolia-2010"
+  titre: "Olivier Greif 1."
+  url: "https://lafolia.com/olivier-greif-1"
+  publication: "La Folia"
+  auteur: "Walt Mundkowsky"
+  langue: "en"
+  date: "2010-11-24"
+  resume: >
+      Critique du disque Zig Zag Territoires (The Battle of Agincourt, Quatuor à cordes n° 2), avec des éléments sur la vie et le catalogue de Greif.
+
+- id: "overgrownpath-2012"
+  titre: "A composer and his guru"
+  url: "https://www.overgrownpath.com/2012/03/composer-and-his-guru.html"
+  publication: "On An Overgrown Path"
+  langue: "en"
+  date: "2012-03-08"
+  resume: >
+      Essai biographique centré sur les années passées auprès de Sri Chinmoy et le retour de Greif à son prénom, la Sonate de Requiem étant présentée comme son œuvre la plus connue.
+
+- id: "vagnethierry-2012"
+  titre: "Olivier Greif – Sonate de Requiem – Piano Trio"
+  url: "https://vagnethierry.fr/olivier-greif-sonate-de-requiem-piano-trio/"
+  publication: "Musique classique & Co"
+  auteur: "Thierry Vagne"
+  langue: "fr"
+  date: "2012-12-30"
+  resume: >
+      Critique du disque Harmonia Mundi, qui rapproche le style de Greif de celui de Schnittke et décrit la structure de la Sonate de Requiem et le Trio de 1998.
+
+- id: "gapplegate-2013"
+  titre: "Olivier Greif, Sonata de Requiem, Bertrand, Amoyel, Weithaas"
+  url: "https://classicalmodernmusic.blogspot.com/2013/11/olivier-greif-sonata-de-requiem.html"
+  publication: "Gapplegate Classical-Modern Music Review"
+  auteur: "Grego Applegate Edwards"
+  langue: "en"
+  date: "2013-11-07"
+  resume: >
+      Critique élogieuse du disque Sonate de Requiem et Trio, qui compare l’écriture de Greif à celles de Messiaen et d’Ives.
+
+- id: "musicweb-2016"
+  titre: "GREIF - Sonate de Requiem, Piano Trio Harmonia Mundi HMC901900"
+  url: "https://www.musicweb-international.com/classrev/2016/Jun/Greif_sonate_HMC901900.htm"
+  publication: "MusicWeb International"
+  auteur: "Bert Bailey"
+  langue: "en"
+  date: "2016-06"
+  resume: >
+      Critique du disque Harmonia Mundi, qui salue la Sonate de Requiem et le Trio et range Greif parmi les compositeurs que l’auteur estime le plus.
+
+- id: "musicweb-2020"
+  titre: "Greif Piano Quintet CIAR CLASSICS CC002"
+  url: "https://www.musicweb-international.com/classrev/2020/Oct/Greif-quintet-CC002.htm"
+  publication: "MusicWeb International"
+  auteur: "Stephen Greenbank"
+  langue: "en"
+  date: "2020-10"
+  resume: >
+      Critique du disque du Quintette avec piano « A Tale of the World » (1994) par le Quintette Syntonia, avec des notes biographiques.
+
+- id: "greenman"
+  titre: "Olivier Greif’s Sonate de Requiem, Trio avec piano"
+  url: "https://agreenmanreview.com/music-2/olivier-greifs-sonate-de-requiem-trio-avec-piano/"
+  publication: "A Green Man Review"
+  auteur: "Robert M. Tilendis"
+  langue: "en"
+  date: null
+  resume: >
+      Critique du disque Harmonia Mundi, qui salue la Sonate de Requiem et le Trio et commente les notes du compositeur lui-même.
+
+- id: "harmoniamundi"
+  titre: "Sonate de Requiem. Piano Trio"
+  url: "https://harmoniamundi.com/en/albums/sonate-de-requiem-piano-trio"
+  publication: "harmonia mundi"
+  langue: "en"
+  date: "2013-06"
+  resume: >
+      Fiche du disque (Emmanuelle Bertrand, Pascal Amoyel, Antje Weithaas ; parution originale en 2006), dont le texte présente Greif comme « un vrai citoyen du monde ».
+
+- id: "iemj-reve-du-monde"
+  titre: "Le rêve du monde (The dream of the world)"
+  url: "https://www.iemj.org/en/le-reve-du-monde-the-dream-of-the-world/"
+  publication: "Institut Européen des Musiques Juives"
+  langue: "en"
+  date: "2017-09-01"
+  resume: >
+      Notice du disque INA Mémoire Vive consacré à Greif (Diapason d’or 2010), qui évoque la déportation de son père à Auschwitz et la sonate Le Rêve du monde.
+
+- id: "iemj-biographie"
+  titre: "Greif, Olivier (1950-2000)"
+  url: "https://www.iemj.org/en/greif-olivier-1950-2000/"
+  publication: "Institut Européen des Musiques Juives"
+  auteur: "Bruno Fraitag"
+  langue: "en"
+  date: "2013-06-04"
+  resume: >
+      Courte biographie : formation auprès de Berio, période de recherche spirituelle, œuvres liées à la guerre et à la Shoah, mort en mai 2000.
+
+- id: "donemus-requiem-2026"
+  titre: "Olivier Greif: Requiem"
+  url: "https://donemus.nl/events/olivier-greif-requiem/"
+  publication: "Donemus"
+  langue: "en"
+  date: "2026-01-15"
+  resume: >
+      Annonce du concert du Chœur de Radio France donnant le Requiem à la Maison de la Radio, précédé d’œuvres jouées par Emmanuelle Bertrand et Pascal Amoyel.
+
+- id: "wikipedia-fr"
+  titre: "Olivier Greif"
+  url: "https://fr.wikipedia.org/wiki/Olivier_Greif"
+  publication: "Wikipédia"
+  langue: "fr"
+  date: "2005-11-22"
+  resume: >
+      Article encyclopédique : biographie, catalogue des œuvres, prix, discographie, bibliographie et filmographie.
+
+- id: "wikipedia-en"
+  titre: "Olivier Greif"
+  url: "https://en.wikipedia.org/wiki/Olivier_Greif"
+  publication: "Wikipedia"
+  langue: "en"
+  date: "2006-09-05"
+  resume: >
+      Article encyclopédique en anglais : vie, influences, œuvres par genre, discographie et bibliographie.
+
+- id: "symetrie"
+  titre: "Olivier Greif (1950-2000)"
+  url: "https://symetrie.com/en/authors/olivier.greif"
+  publication: "Symétrie"
+  langue: "en"
+  date: "2020-10-03"
+  resume: >
+      Page auteur de l’éditeur : biographie et catalogue des partitions et éditions critiques de Greif publiées par Symétrie.
+
+- id: "artchipel"
+  titre: "GREIF Olivier"
+  url: "https://www.artchipel.net/en/compositeur/greif-olivier/"
+  publication: "Éditions Musicales Artchipel"
+  langue: "en"
+  date: null
+  resume: >
+      Page compositeur de l’éditeur : courte biographie, partitions en vente (The Meeting of the Waters, Sonate de Requiem) et citation de Greif sur sa musique.
+
+- id: "wisemusic"
+  titre: "Olivier Greif"
+  url: "https://www.wisemusicclassical.com/composer/4455/Olivier-Greif/"
+  publication: "Wise Music Classical"
+  langue: "en"
+  date: null
+  resume: >
+      Page compositeur de l’éditeur : biographie évoquant les œuvres liées à la Shoah (Todesfuge, Lettres de Westerbork), le style et la discographie.
